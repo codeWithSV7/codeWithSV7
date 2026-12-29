@@ -8,7 +8,7 @@
 
 Final-year B.Tech CSE (AI & ML) undergraduate · Class of 2027 · India
 
-I build practical AI applications that combine intelligent retrieval, reliable backends and thoughtful user experiences.
+Curious about emerging technology, I enjoy turning research ideas into practical applications that combine intelligent retrieval, reliable backends and thoughtful user experiences.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/golla-srivathsava-20115b356/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-1A1A1A?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/srivathsava_7/)
@@ -26,6 +26,18 @@ I build practical AI applications that combine intelligent retrieval, reliable b
 - Building Python applications with FastAPI, Django, REST APIs, databases and responsive interfaces.
 - Exploring retrieval evaluation, evidence grounding and practical model deployment.
 - Preparing for opportunities in AI engineering and Python full-stack development.
+
+## Currently exploring
+
+| Area | Learning direction |
+| :--- | :--- |
+| Agentic AI | Tool calling, multi-step workflows, LangGraph and Model Context Protocol (MCP) |
+| Multimodal AI & RAG | Video understanding, hybrid retrieval, temporal grounding and LLM evaluation |
+| Applied LLMs | Local inference, small language models, prompt design and structured outputs |
+| AI engineering & MLOps | Model evaluation, reproducible experiments, API deployment and monitoring |
+| Full-stack engineering | Async Python services, testing, secure APIs and responsive web applications |
+
+These are learning and research interests, not claims of professional expertise.
 
 ## Selected projects
 
