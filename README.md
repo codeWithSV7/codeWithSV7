@@ -1,43 +1,10 @@
-<div align="center">
+![Golla Srivathsava — aspiring AI engineer and Python developer. Final-year B.Tech CSE (AI & ML), class of 2027.](./assets/hero.svg?v=1)
 
-<img src="assets/profile-banner.svg" alt="Golla Srivathsava — AI &amp; software engineering" width="100%" />
+# Golla Srivathsava · codeWithSV7
 
-# Hi, I’m Golla Srivathsava
+I’m a B.Tech CSE (AI & ML) student in Vijayawada, India. I enjoy turning emerging technology and research ideas into practical AI applications and reliable software. I’m preparing for entry-level AI engineering and Python full-stack development opportunities.
 
-**AI Engineering · Python Full-Stack Development · Applied Machine Learning**
-
-Final-year B.Tech CSE (AI & ML) undergraduate · Class of 2027 · India
-
-Curious about emerging technology, I enjoy turning research ideas into practical applications that combine intelligent retrieval, reliable backends and thoughtful user experiences.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/golla-srivathsava-20115b356/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-1A1A1A?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/srivathsava_7/)
-[![Explore repositories](https://img.shields.io/badge/Explore%20my%20repositories-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codeWithSV7?tab=repositories)
-[![Current focus](https://img.shields.io/badge/Current%20focus-Multimodal%20RAG-0E7490?style=for-the-badge)](#research-focus)
-
-</div>
-
----
-
-## About me
-
-- Developing **SceneAgent**, a scene-aware video question-answering system for my final-year research.
-- Interested in retrieval-augmented generation (RAG), multimodal AI, multilingual voice agents and computer vision.
-- Building Python applications with FastAPI, Django, REST APIs, databases and responsive interfaces.
-- Exploring retrieval evaluation, evidence grounding and practical model deployment.
-- Preparing for opportunities in AI engineering and Python full-stack development.
-
-## Currently exploring
-
-| Area | Learning direction |
-| :--- | :--- |
-| Agentic AI | Tool calling, multi-step workflows, LangGraph and Model Context Protocol (MCP) |
-| Multimodal AI & RAG | Video understanding, hybrid retrieval, temporal grounding and LLM evaluation |
-| Applied LLMs | Local inference, small language models, prompt design and structured outputs |
-| AI engineering & MLOps | Model evaluation, reproducible experiments, API deployment and monitoring |
-| Full-stack engineering | Async Python services, testing, secure APIs and responsive web applications |
-
-These are learning and research interests, not claims of professional expertise.
+![What I build: AI applications, backend services, and research prototypes. Currently exploring agentic AI, multimodal RAG and applied LLMs.](./assets/about-life.svg?v=1)
 
 ## Selected projects
 
@@ -65,59 +32,23 @@ Key areas of exploration:
 - Temporal reasoning and evidence verification
 - Evaluation of retrieval quality, answer grounding and latency
 
-## Technical toolkit
+![Technical toolkit: languages, AI and retrieval, backend and web, and developer tools.](./assets/stack.svg?v=1)
 
-**Languages**
+**Languages:** Python, Java, C, SQL, JavaScript  
+**AI & data:** PyTorch, scikit-learn, OpenCV, NumPy, Pandas, LangChain, Qdrant and multimodal RAG  
+**Backend & web:** FastAPI, Django, REST APIs, React, MySQL, SQLite  
+**Developer tools:** Git, Docker, Postman, Linux
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-334155?style=flat-square)
+Learning interests include tool-calling and MCP, local LLM inference, agentic workflows, evaluation, reproducible ML experiments and deployment.
 
-**AI & Data**
+![Developer identity — public GitHub profile snapshot on 29 December 2026: 11 public repositories, 6 pinned projects, 268 contributions in the preceding year.](./assets/id-dashboard.svg?v=1)
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
-![RAG](https://img.shields.io/badge/Multimodal%20RAG-0E7490?style=flat-square)
+[Live contribution activity](https://github.com/codeWithSV7#js-contribution-activity-description) · [Repositories](https://github.com/codeWithSV7?tab=repositories) · [DSA practice](https://github.com/codeWithSV7/DSA)
 
-**Backend, Web & Databases**
+![Let’s connect — LinkedIn and LeetCode. The links below open the real profiles.](./assets/connect.svg?v=1)
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-334155?style=flat-square)
+**[LinkedIn — Golla Srivathsava](https://www.linkedin.com/in/golla-srivathsava-20115b356/)** · **[LeetCode — srivathsava_7](https://leetcode.com/u/srivathsava_7/)**
 
-**Dev tools**
+Open to learning, collaborating and building useful AI-driven software.
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-## Coding activity
-
-| GitHub | LeetCode |
-| :--- | :--- |
-| [Contribution activity](https://github.com/codeWithSV7#js-contribution-activity-description) · [Repositories](https://github.com/codeWithSV7?tab=repositories) | [Coding profile and problem-solving statistics](https://leetcode.com/u/srivathsava_7/) |
-
-I practise data structures and algorithms using [my DSA repository](https://github.com/codeWithSV7/DSA) and LeetCode. GitHub's native contribution calendar appears below this profile.
-
----
-
-<div align="center">
-
-**Learning by building, testing and improving real projects.**
-
-Open to entry-level opportunities and collaboration on AI, retrieval systems and full-stack applications.
-
-[Connect on LinkedIn](https://www.linkedin.com/in/golla-srivathsava-20115b356/) · [LeetCode](https://leetcode.com/u/srivathsava_7/)
-
-</div>
+<!-- The SVG cards have static fallback content and honor prefers-reduced-motion. All images and fonts are embedded locally. -->
